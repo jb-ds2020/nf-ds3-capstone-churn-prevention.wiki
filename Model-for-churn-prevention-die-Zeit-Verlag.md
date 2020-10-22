@@ -1,5 +1,3 @@
-# Model for churn prevention at die Zeit Verlag
-
 **Team:** Jonas Bechthold, Silas Mederer & Carlotta Ulm
 
 **Business Case:** Churn prevention
