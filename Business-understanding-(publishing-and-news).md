@@ -5,3 +5,5 @@ Here we will describe the business concepts
 # News
 
 # Digitalization of the media
+
+# Customer life cycle
