@@ -17,10 +17,10 @@ The basis for effective churn prevention is the collection of as much data as po
 Once the customers at risk have been identified, the measures to be taken to keep them must be determined. Essentially, the following strategies can be distinguished: <br>
 
     * Reward strategy: Small incentives are used to reward a continuation of the customer relationship (coupons, special discounts, 
-    invitations). <br>
-    * Loss compensation: Compensation for a loss suffered by the customer due to a mistake in the company. <br>
-    * Communication strategy: Explanation of the meaningfulness of the customer relationship, renewed building of trust. <br>
-    * Termination barriers: Creation of hurdles to prevent the customer from leaving the company. <br>
+    invitations).
+    * Loss compensation: Compensation for a loss suffered by the customer due to a mistake in the company. 
+    * Communication strategy: Explanation of the meaningfulness of the customer relationship, renewed building of trust. 
+    * Termination barriers: Creation of hurdles to prevent the customer from leaving the company.
 
 It is crucial that a churning tendency is detected as early as possible in the course of optimal churn prevention. The earlier it is detected, the greater the probability of recovery and the lower the loss of revenue.
 
