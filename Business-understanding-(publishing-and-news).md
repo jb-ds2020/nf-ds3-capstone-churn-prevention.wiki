@@ -14,5 +14,7 @@ Younger generations in particular are accustomed to instant access to global con
 # Customer lifetime value
 Customer Lifetime Value (CLV) is a quantity, which determines the relation to a customer and controls the marketing activities. In media the total revenue is not only based on a single transaction (in this case a monthly, quaterly, yearly newspaper subscription) but rather by a longterm customer relationship. Companies have to know the customer lifetime value of their customer to maximize revenues. 
 
-In our case the CLV can by calculated by mutiplying the annual revenue of a subscription $$ \frac{7} $$
+In our case the CLV can by calculated by the sum from time t=r to t=infinity of mutiplying the annual revenue of a subscription REV times the non-churning rate (r) to the power of t divided by (1+i) (i is the discount rate) to the power of t minus the acquisition cost (AC). 
+
+For the duration t we have to assume the maximum age of a subscriber and we could then calculate the value of each customer, assuming a discount rate and an estimated non churning rate.  
 
