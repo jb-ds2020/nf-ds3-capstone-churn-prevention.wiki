@@ -1,0 +1,1 @@
+Here we will discuss which models we use for the unsupervised part - NN and CNN.
