@@ -16,6 +16,8 @@ Customer Lifetime Value (CLV) is a quantity, which determines the relation to a 
 
 In our case the CLV can by calculated by the sum from time t=r to t=infinity of mutiplying the annual revenue of a subscription REV times the non-churning rate (r) to the power of t divided by (1+i) (i is the discount rate) to the power of t minus the acquisition cost (AC). 
 
+![f1]
+
 For the duration t we have to assume the maximum age of a subscriber and we could then calculate the value of each customer, assuming a discount rate and an estimated non churning rate.  
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=CLV = REV \cdot \sum_{t=r}^\infty \frac{r^t}{(1-i)^t} - AC
