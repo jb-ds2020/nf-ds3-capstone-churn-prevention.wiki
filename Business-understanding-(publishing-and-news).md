@@ -22,4 +22,10 @@ in which REV is the subscription annual revenues, r the non-churning rate, t the
 
 For the duration t we have to assume the maximum age of a subscriber and we could then calculate the value of each customer, assuming a discount rate and an estimated non churning rate.  
 
+In our case we should have a closer look on the CLV from the following perspectives:
+
+* Age: How old is the customer and how long is she/he subscriber?
+* Churn rate: Which values can be used and how to estimate them?
+* Subscription Type: Yearly, quaterly or monthly subscription? 
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=CLV=REV\cdot\sum_{t=r}^\infty\frac{r^t}{(1-i)^t}-AC
