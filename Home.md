@@ -4,7 +4,7 @@
 
 **Business Case:** Churn prevention
 
-**Goal:** Beat the Model of ‘Die Zeit’
+**Goal:** Beat the Model of ‘Die Zeit Verlag’
 
 **Metric:** F1 and ROC/AUC to compare models 
 
@@ -12,7 +12,7 @@
 
 For the supervised (with label) ML the data imbalance must be handled. The aim is to identify as many as possible “real” subscription churns as possible. Incorrectly identifying “non real” churns is not of the highest priority (Recall vs. Accuracy), since we would recommend churn mitigation methods for these subscribers. The main target is therefore to understand the behavioral patterns of customers and to optimize the churn prevention while reducing the overall cost. 
 
-**Bonus:** Customer lifecycle target groups (cluster), gui
+**Bonus:** Customer lifecycle target groups (cluster), GUI, SQL Database
 
 **Methods and Technologies:** Preprocessing (Cleaning, EDA), unsupervised learning for clustering, supervised ML classification, advanced methods consisting of ANN (Artificial Neural Networks), CNN (baseline model BG-NBD MODEL)
 
