@@ -52,7 +52,7 @@ Surprises and delight retention marketing uses the churn score (probability) to 
 
 Other applications include Niche Product Opt-Ins and Customer Experience Management. Since long-term subscribers tend to be more valuable and generate more revenue, publishers have found that offering additional products or benefits to subscribers for free, on an opt-in basis, increases the likelihood that they will maintain a subscription. Optimizing the customer experience and increasing personalization is also critically important, as consumers are more likely to cancel a subscription of they feel the content is becoming less relevant to them.
 
-Source: (https://www.newsmediaalliance.org/webinar-reduce-subscriber-churn/)
+Source: [https://www.newsmediaalliance.org/webinar-reduce-subscriber-churn/](https://www.newsmediaalliance.org/webinar-reduce-subscriber-churn/)
 
 # Die Zeit subscribtions
 - Zeit.de mit Werbung: 
