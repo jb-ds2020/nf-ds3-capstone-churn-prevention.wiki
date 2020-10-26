@@ -40,12 +40,12 @@ _Source: Die Zeit (2020), [https://abo.zeit.de/](https://abo.zeit.de/) accessed:
 
 # Newstrends
 
-# Digitalization of the media
+## Digitalization of the media
 Technology and the internet changed the manner in which we produce and consume news. Digital journalism is a form of journalism where editorial content is distributed via the internet. Fewer barriers of entry, lowered distribution costs, and diverse computer networking technologies have led to the widespread practice of digital journalism. Subscriptions and memberships are the key priority of the news industry going forward. Companies try different revenue models to increase their customer interaction. From micropayment models, where consumers only pay for individual articles through to complete subscription models. 
 The most popular monetization models being subscription based and advertisement based model. 
 Many newspapers have created online sites to remain competitive and have taken advantage of audio, video, and text linking to remain at the top of news consumers' lists. Newspapers lose a lot of ground to their online counterparts, with ad revenue shifting to the Internet, and subscription to the printed paper decreasing.
 
-### Changes in the Media Consumption
+## Changes in the Media Consumption
 Younger generations in particular are accustomed to instant access to global content at all times. Mobile technology allows a growing number of consumers to access online content. Nevertheless, the tangible nature of the fiscal media remains important for a large percentage of consumers. Research indicates that people going directly to news websites stay for less than two minutes. Nevertheless, the power of the print media has undoubtedly declined due to the spread of digital media and technological progress.
 
 
