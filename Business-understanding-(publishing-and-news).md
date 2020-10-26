@@ -58,6 +58,6 @@ Gift subscriptions are not paid for by the person receiving them, but are given 
 - Zeit Magazine:
 Various magazines about study, art, history and knowledge. The prices vary as well as the cycles of publication.
 
-_Sorce: Die Zeit (2020), [Quelle: Die Zeit (2020), https://abo.zeit.de/ Zugriff: 25.10.2020.](https://abo.zeit.de/) Zugriff: 25.10.2020._
+_Sorce: Die Zeit (2020), [https://abo.zeit.de/](https://abo.zeit.de/) Zugriff: 25.10.2020._
 
 
