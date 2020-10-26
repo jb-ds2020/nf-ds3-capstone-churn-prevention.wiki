@@ -72,7 +72,7 @@ Gift subscriptions are not paid for by the person receiving them, but are given 
 - Zeit Magazine:
 Various magazines about study, art, history and knowledge. The prices vary as well as the cycles of publication.
 
-| Name                        | Thema          | p.a.                  | Price (each)      |
+| Name                        | Topic          | Issues (p.a.)                  | Price (each)      |
 |--------------------------|----------------|-------------------|--------------------|
 | Leo                           | Kinder          | 8                      |     4,60                
 | Campus                    | Studium        | 6                      |     3,20               
