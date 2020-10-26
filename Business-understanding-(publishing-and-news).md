@@ -58,7 +58,7 @@ Source: [https://www.newsmediaalliance.org/webinar-reduce-subscriber-churn/](htt
 
 # Die Zeit subscribtions
 - Zeit.de mit Werbung: 
-Free offer for the reader with advertisements that are sold through time.
+Free offer for the reader with advertisements that are sold through die Zeit.
 - Die Zeit klassisch Vorteils Abo:
 Every Thursday a printed edition of the newspaper, as well as the Zeit Magazin, free of charge. The offer can be cancelled at any time (notice period 2 weeks) and costs 5.40 Euro per issue, which corresponds to 280.80 Euro in the year. 
 - Die Zeit mit Christ & Welt:
