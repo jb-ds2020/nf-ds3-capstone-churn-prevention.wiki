@@ -1,9 +1,10 @@
 Here we will describe the business concepts
 
 # Publishing
-Publishing is the activity of making information, literature, music, software and other content available to the public for sale or for free. Traditionally, the term refers to the distribution of printed works, such as books, newspapers, and magazines. With the advent of digital information systems, the scope has expanded to include electronic publishing such as ebooks, academic journals, micropublishing, websites, blogs, video game publishing, and the like.
+Publishing is the activity of making information, literature, music, software and other content available to the public for sale or for free. Traditionally, the term refers to the distribution of printed works, such as books, newspapers, and magazines. With the advent of digital information systems, the scope has expanded to include electronic publishing such as ebooks, academic journals, micropublishing, websites, blogs, video game publishing, and the like. (Source: Wikipedia 2020, https://en.wikipedia.org/wiki/Publishing, accessed 25.10.2020)
 
-Die Zeit is a Hamburg (Germany) based news publisher. It prints a weekly published newspaper (print), operates an news [homepage](https://www.zeit.de/index) (online) and is present at least on Instagram, Facebook, Twitter (social media). Die Zeit as publisher and media company has a reach of 1.72 million customers and sales about 532.000 papers. The place of publication has always been Hamburg. Die Zeit maintains editorial offices in Beirut, Berlin, Brussels, Frankfurt am Main, Leipzig, Moscow, New York, Paris, Beijing, Washington, Vienna and Zurich. A correspondent of Die Zeit works in London. A lot of editors and correspondents are employed by die Zeit, but as everywhere a few of the articles are written by freelancers. The resorts are politics (Politik), economy and society (Wirtschaft und Gesellschaft), culture and discovery (Kultur & Entdecken), science and digital (Wissen & Digital) and sports (Sport).
+Die Zeit is a Hamburg (Germany) based news publisher. It prints a weekly published newspaper (print), operates an news [homepage](https://www.zeit.de/index) (online) and is present at least on Instagram, Facebook, Twitter (social media). Die Zeit as publisher and media company has a reach of 1.72 million customers and sales about 532.000 papers. The place of publication has always been Hamburg. Die Zeit maintains editorial offices in Beirut, Berlin, Brussels, Frankfurt am Main, Leipzig, Moscow, New York, Paris, Beijing, Washington, Vienna and Zurich. A correspondent of Die Zeit works in London. A lot of editors and correspondents are employed by die Zeit, but as everywhere a few of the articles are written by freelancers. The resorts are politics (Politik), economy and society (Wirtschaft und Gesellschaft), culture and discovery (Kultur & Entdecken), science and digital (Wissen & Digital) and sports (Sport). (Source: Wikipedia 2020, https://de.wikipedia.org/wiki/Die_Zeit, accessed 25.10.2020)
+
 
 # News
 
@@ -61,6 +62,6 @@ Gift subscriptions are not paid for by the person receiving them, but are given 
 - Zeit Magazine:
 Various magazines about study, art, history and knowledge. The prices vary as well as the cycles of publication.
 
-_Sorce: Die Zeit (2020), [https://abo.zeit.de/](https://abo.zeit.de/) Zugriff: 25.10.2020._
+_Sorce: Die Zeit (2020), [https://abo.zeit.de/](https://abo.zeit.de/) accessed: 25.10.2020._
 
 
