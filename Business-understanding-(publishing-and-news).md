@@ -46,6 +46,8 @@ In our case we should have a closer look on the CLV from the following perspecti
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=CLV=REV\cdot\sum_{t=r}^\infty\frac{r^t}{(1-i)^t}-AC
 
+# How to motivate people to stay?
+
 # Die Zeit subscribtions
 - Zeit.de mit Werbung: 
 Free offer for the reader with advertisements that are sold through time.
