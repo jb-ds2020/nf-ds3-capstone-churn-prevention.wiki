@@ -50,6 +50,8 @@ Source: (https://en.wikipedia.org/wiki/Digital_journalism)
 ## Changes in the Media Consumption
 Younger generations in particular are accustomed to instant access to global content at all times. Mobile technology allows a growing number of consumers to access online content. Nevertheless, the tangible nature of the fiscal media remains important for a large percentage of consumers. Research indicates that people going directly to news websites stay for less than two minutes. Nevertheless, the power of the print media has undoubtedly declined due to the spread of digital media and technological progress.
 
+Source: [Digital Media:Rise of On-demand Content, Deloitte](https://www2.deloitte.com/content/dam/Deloitte/in/Documents/technology-media-telecommunications/in-tmt-rise-of-on-demand-content.pdf)
+
 
 # Customer lifetime value
 Customer Lifetime Value (CLV) is a quantity, which determines the relation to a customer and controls the marketing activities. In media the total revenue is not only based on a single transaction (in this case a monthly, quaterly, yearly newspaper subscription) but rather by a longterm customer relationship. Companies have to know the customer lifetime value of their customer to maximize revenues. 
