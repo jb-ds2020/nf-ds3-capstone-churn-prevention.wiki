@@ -48,6 +48,12 @@ In our case we should have a closer look on the CLV from the following perspecti
 
 # How to motivate people to stay?
 
+Surprises and delight retention marketing uses the churn score (probability) to identify those subscribers with the highest risk of churn and sending them a gift of appreciation (thank-you note), gift cards or portable phone chargers (or powerbanks). The rewards led to a lower churn rate among subscribers, with the greeting card showing to be the most cost effective and successful method to retain subscribers.
+
+Other applications include Niche Product Opt-Ins and Customer Experience Management. Since long-term subscribers tend to be more valuable and generate more revenue, publishers have found that offering additional products or benefits to subscribers for free, on an opt-in basis, increases the likelihood that they will maintain a subscription. Optimizing the customer experience and increasing personalization is also critically important, as consumers are more likely to cancel a subscription of they feel the content is becoming less relevant to them.
+
+[Source](https://www.newsmediaalliance.org/webinar-reduce-subscriber-churn/)
+
 # Die Zeit subscribtions
 - Zeit.de mit Werbung: 
 Free offer for the reader with advertisements that are sold through time.
