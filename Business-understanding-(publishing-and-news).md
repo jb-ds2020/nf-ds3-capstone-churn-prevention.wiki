@@ -41,3 +41,23 @@ In our case we should have a closer look on the CLV from the following perspecti
 * Subscription Type: Yearly, quaterly or monthly subscription? 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=CLV=REV\cdot\sum_{t=r}^\infty\frac{r^t}{(1-i)^t}-AC
+
+# Die Zeit subscribtions
+- Zeit.de mit Werbung
+Free offer for the reader with advertisements that are sold through time.
+- Die Zeit klassisch Vorteils Abo
+Every Thursday a printed edition of the newspaper, as well as the Zeit Magazin, free of charge. The offer can be cancelled at any time (notice period 2 weeks) and costs 5.40 Euro per issue, which corresponds to 280.80 Euro in the year. 
+- Die Zeit mit Christ & Welt
+Costs €5.70 or €296.40 per issue and includes the additional Christ & World section.
+- Die Zeit digital
+Like the time classic advantage subscription
+- Die Zeit Studenten
+Like the time classic only cheaper 3,40 per issue or 176,80 Euro per year. Furthermore, the Zeit Campus issue is included 6 times a year.
+- Geschenkabos
+Gift subscriptions are not paid for by the person receiving them, but are given as a gift to that person by another person. Periods are half a year (26 issues) or a whole year (52). These subscriptions therefore expire automatically. 
+- Zeit Magazine
+Various magazines about study, art, history and knowledge. The prices vary as well as the cycles of publication.
+
+_Sorce: Die Zeit (2020), [Quelle: Die Zeit (2020), https://abo.zeit.de/ Zugriff: 25.10.2020.](https://abo.zeit.de/) Zugriff: 25.10.2020._
+
+
