@@ -72,6 +72,16 @@ Gift subscriptions are not paid for by the person receiving them, but are given 
 - Zeit Magazine:
 Various magazines about study, art, history and knowledge. The prices vary as well as the cycles of publication.
 
+| Name                        | Thema          | p.a.                  | Price (each)      |
+|--------------------------|----------------|-------------------|--------------------|
+| Leo                           | Kinder          | 8                      |     4,60                
+| Campus                    | Studium        | 6                      |     3,20               
+| Zeit Geschichte        | Geschichte    | 6                      |    6,90               
+| Weltkunst                 | Kunst            | 12                    |   11,00               
+| Kunst & Auktionen  | Kunst            | 20                    |     4,40                
+| KQ Kunstquartal      | Kunst             | 4                     |     8,00                
+| Zeit Verbrechen        | Verbrechen    | 4                     |     6,50                
+
 _Source: Die Zeit (2020), [https://abo.zeit.de/](https://abo.zeit.de/) accessed: 25.10.2020._
 
 
