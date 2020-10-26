@@ -64,7 +64,7 @@ Every Thursday a printed edition of the newspaper, as well as the Zeit Magazin, 
 - Die Zeit mit Christ & Welt:
 Costs €5.70 or €296.40 per issue and includes the additional Christ & World section.
 - Die Zeit digital:
-Like the time classic advantage subscription
+Like die Zeit classic advantage subscription but as epaper and also a exclusive zeit.de access called Zeit plus (Z+)
 - Die Zeit Studenten:
 Like the time classic only cheaper 3,40 per issue or 176,80 Euro per year. Furthermore, the Zeit Campus issue is included 6 times a year.
 - Geschenkabos:
