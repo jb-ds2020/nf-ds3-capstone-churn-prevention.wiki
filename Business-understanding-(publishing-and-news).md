@@ -45,6 +45,8 @@ Technology and the internet changed the manner in which we produce and consume n
 The most popular monetization models being subscription based and advertisement based model. 
 Many newspapers have created online sites to remain competitive and have taken advantage of audio, video, and text linking to remain at the top of news consumers' lists. Newspapers lose a lot of ground to their online counterparts, with ad revenue shifting to the Internet, and subscription to the printed paper decreasing.
 
+Source: (https://en.wikipedia.org/wiki/Digital_journalism)
+
 ## Changes in the Media Consumption
 Younger generations in particular are accustomed to instant access to global content at all times. Mobile technology allows a growing number of consumers to access online content. Nevertheless, the tangible nature of the fiscal media remains important for a large percentage of consumers. Research indicates that people going directly to news websites stay for less than two minutes. Nevertheless, the power of the print media has undoubtedly declined due to the spread of digital media and technological progress.
 
@@ -88,4 +90,6 @@ Once the customers at risk have been identified, the measures to be taken to kee
 * Termination barriers: Creation of hurdles to prevent the customer from leaving the company.
 
 It is crucial that a churning tendency is detected as early as possible in the course of optimal churn prevention. The earlier it is detected, the greater the probability of recovery and the lower the loss of revenue.
+
+Source: [Churn prevention](https://syrcon.com/blog-post/churn-prevention-techniken-zur-abwanderungspraevention/#:~:text=Grundlage%20f%C3%BCr%20eine%20effektive%20Churn,ein%20modernes%20CRM%2DSystem%20leisten.)
 
