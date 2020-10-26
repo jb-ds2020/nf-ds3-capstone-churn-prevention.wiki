@@ -6,10 +6,9 @@ Die Zeit is a Hamburg (Germany) based news publisher. It prints a weekly publish
 
 ## Economic key values
 Zeit's paid circulation was around 504,100 copies in the fourth quarter of 2019. Compared to the fourth quarter of 2014, this represents a very moderate decline in circulation, making Zeit stand out in the German newspaper market. The total circulation figure also includes the e-paper edition, which increased from around 6,350 copies in the fourth quarter of 2012 to around 131,200 copies in the fourth quarter of 2019.
-In comparison to the relatively constant circulation, the reach of the time could be significantly increased in recent years: Whereas in 2004 it still had 1.23 million readers, in 2019 Zeit could achieve a reach of 1.72 million readers.
-Advertising sales reached a record level in 2017, but fell slightly in the following years 2018 and 2019 and have tended to develop positively in recent years. 
 
-(Source: Statista 2020, [Articel](https://de.statista.com/statistik/daten/studie/173862/umfrage/umsatz-vom-zeit-verlag-seit-2007/#:~:text=Die%20Zeit%20Verlagsgruppe%20konnte%20im,noch%20bei%20123%20Millionen%20Euro), accessed 26.10.2020)
+In comparison to the relatively constant circulation, the reach of the time could be significantly increased in recent years: Whereas in 2004 it still had 1.23 million readers, in 2019 Zeit could achieve a reach of 1.72 million readers.
+Advertising sales reached a record level in 2017, but fell slightly in the following years 2018 and 2019 and have tended to develop positively in recent years. (Source: Statista 2020, [Article](https://de.statista.com/statistik/daten/studie/173862/umfrage/umsatz-vom-zeit-verlag-seit-2007/#:~:text=Die%20Zeit%20Verlagsgruppe%20konnte%20im,noch%20bei%20123%20Millionen%20Euro), accessed 26.10.2020)
 
 
 # News
