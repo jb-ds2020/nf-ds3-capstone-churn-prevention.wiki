@@ -18,7 +18,9 @@ For the supervised ML methods, a possible data imbalance must be handled. The ai
 **Methods and Technologies:** Preprocessing (Cleaning, EDA), unsupervised learning for clustering, supervised ML classification, advanced methods consisting of ANN (Artificial Neural Networks), CNN
 
 **Project Goal and business plan**
-The main goal, what we want to achieve is the prediction of a subscriber to churn. We want to predict who will churn and when. For the time estimation we want to find out, what a typical timespan is, from subscription start to the date of receipt of the churn.  
+
+The main goal, is the prediction of churn of subscribers. We want to predict who will churn and when. For the time estimation we want to find out, what a typical timespan is, from subscription start to the date of receipt of the churn. This timespan is an important threshold for when to contact the subscriber and to dissuade the subscriber from churning. 
+
 We want to estimate the following: With a probability of xxx percent the subscriber will churn. Then we can combine this probability with the typical timespan we found out to undertake churn prevention actions. We want to give a recommendation when to contact the subscribers.
 
 When considering time we also want to investigate user interaction of churns. For this purpose we can consider different time spans:
