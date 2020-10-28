@@ -42,7 +42,7 @@ When considering time we also want to investigate user interaction of churns. Fo
 - three months (3m),
 - six months (6m).
 
-For these time span we have data from different user activity in relation to the date the subscription was churned. 
+For these time spans we have data from different user activities related to the date on which the subscription was cancelled. 
 
 One question we would like to answer is how often the churn prediction model should be run. 
 
