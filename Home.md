@@ -15,7 +15,25 @@ For the supervised ML methods, a possible data imbalance must be handled. The ai
 
 **Bonus:** Customer lifecycle target groups (cluster), GUI, SQL Database
 
-**Methods and Technologies:** Preprocessing (Cleaning, EDA), unsupervised learning for clustering, supervised ML classification, advanced methods consisting of ANN (Artificial Neural Networks), CNN (baseline model BG-NBD MODEL)
+**Methods and Technologies:** Preprocessing (Cleaning, EDA), unsupervised learning for clustering, supervised ML classification, advanced methods consisting of ANN (Artificial Neural Networks), CNN
 
 **Project Goal and business plan**
-Here we describe what we want to achieve!  
+The main goal, what we want to achieve is the prediction of a subscriber to churn. We want to predict who will churn and when. For the time estimation we want to find out, what a typical timespan is, from subscription start to the date of receipt of the churn.  
+We want to estimate the following: With a probability of xxx percent the subscriber will churn. Then we can combine this probability with the typical timespan we found out to undertake churn prevention actions. We want to give a recommendation when to contact the subscribers.
+
+When considering time we also want to investigate user interaction of churns. For this purpose we can consider different time spans:
+
+- one week (1w), 
+- one months (1m),
+- three months (3m),
+- six months (6m).
+
+For these time span we have data from different user activity in relation to the date the subscription was churned. 
+
+One question we would like to answer is how often the churn prediction model should be run. 
+
+For the developed machine learning the target metric will be recall to identify als less as possible False Negatives. If we don't want to disturb loyal subscribers, focus should be set on F1 score or accuracy. 
+
+Since there is an existing model by Die Zeit which uses logistic regression, we want to achieve a higher score than this baseline model. 
+
+When prioritizing which subscriber should be contacted, we can focus on customer values in dependence of how long the customer is a subscriber and how much revenue was already generated.
