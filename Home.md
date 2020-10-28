@@ -46,7 +46,7 @@ For these time spans we have data from different user activities related to the 
 
 One question we would like to answer is how often the churn prediction model should be run. 
 
-For the developed machine learning the target metric will be recall to identify as few False Negatives as possible. If we don't want to disturb loyal subscribers, the emphasis should be set on the _F1 score_ or _accuracy_. 
+For the developed machine learning the target metric will be recall to identify as few False Negatives as possible. If we don't want to disturb loyal subscribers, the emphasis should be set on the F1 score or accuracy. 
 
 Since there is an existing model by Die Zeit which uses logistic regression, we want to achieve a higher score than this baseline model. 
 
