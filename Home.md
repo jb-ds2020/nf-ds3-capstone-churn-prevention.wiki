@@ -24,7 +24,7 @@ Supervised ML methods (classification methods) can be used to predict subscripti
 
 For the supervised ML methods, a possible data imbalance must be handled. The aim is to identify as many as possible “real” subscription churns. Incorrectly identifying “non real” churns is not of the highest priority. This focus determines which target metric we are using (Recall vs. Accuracy) for our model. The main target is therefore to understand the behavioral patterns of customers, who are willing to churn and to optimize the churn prevention while reducing the overall cost . 
 
-**Bonus:** 
+## Bonus
 
 Customer lifecycle target groups (cluster), GUI, SQL Database
 
