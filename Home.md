@@ -13,9 +13,9 @@ Churn prevention is your proactive strategy for keeping customers around. It inv
 
 ## Target Metric
 
-**Recall**: avoiding large number of False Negative (actual churn and not detected)
-**F1**: if we don’t want to disturb loyal customers with churn prevention actions
-**ROC/AUC** to compare different models
+* **Recall**: avoiding large number of False Negative (actual churn and not detected)
+* **F1**: if we don’t want to disturb loyal customers with churn prevention actions
+* **ROC/AUC** to compare different models
 
 ## Basic idea
 
