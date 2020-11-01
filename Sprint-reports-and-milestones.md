@@ -1,4 +1,15 @@
 # 1st week
+Done: 
+- Business understanding, 
+- EDA all features and the label
+- Feature engineering
+- Pipeline for num & cat features
+- Baseline model: Logistic Regression, KNN, SVC, Decision Tree, Random Forest, AdaBoost & XGBoost 
+In Progress:
+- Cluster dataset by label "churn"
+- Find autocorrelations
+Reopened:
+- Rank feature importance
 
 # EDA presentation
 
