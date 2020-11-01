@@ -9,7 +9,8 @@ Done:
 
 In Progress:
 - Cluster dataset by label "churn"
-- Find autocorrelations
+- Find autocorrelations between labels
+- Implement ml models and discuss the outputs
 
 Reopened:
 - Rank feature importance
