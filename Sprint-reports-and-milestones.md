@@ -5,6 +5,7 @@ Done:
 - Feature engineering
 - Pipeline for num & cat features
 - Baseline model: Logistic Regression, KNN, SVC, Decision Tree, Random Forest, AdaBoost & XGBoost 
+- Stakeholder meeting
 
 In Progress:
 - Cluster dataset by label "churn"
