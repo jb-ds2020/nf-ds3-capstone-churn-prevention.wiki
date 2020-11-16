@@ -16,9 +16,27 @@ Reopened:
 - Rank feature importance
 
 # EDA presentation
+Held on 09th November.
+
+Feedback: 
+- overall positiv
+- give recommendations for the stakeholder
+- reduce the plotted informations to keep it simple 
 
 # 2nd week
+Done: 
+- Most important features (51)
+- Trained different models
+- Tune and optimize these models
+- Combined them in a Stacking & Voting approach
+- Beat the actual model (Logistic Regression used at die Zeit Verlag)
+- Added ANN to baseline model
 
+In Progress:
+- Prove worth of engineered features (mixed)
+- Tune and understand ANN parameter
+
+Reopened:
 # 3rd week 
 
 # Final presentation 27th November 2020
