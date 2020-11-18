@@ -38,5 +38,11 @@ In Progress:
 
 Reopened:
 # 3rd week 
+Done: 
+- Finished ANN
+- Script for implementation
 
+In Progress:
+- Final presentation
+- Commenting
 # Final presentation 27th November 2020
