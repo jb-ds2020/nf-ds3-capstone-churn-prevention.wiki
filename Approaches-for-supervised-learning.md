@@ -14,20 +14,20 @@ Source: [Medium](https://medium.com/datadriveninvestor/k-nearest-neighbors-in-py
 
 # Model Application
 ## Logistic Regression
-Used as base model. After the hyperparameter tuning we used it in stacking and voting classifier as well.
+Used as base model. After the hyperparameter tuning we used it in stacking and voting classifier as well. [Checkout the Notebook](https://github.com/jb-ds2020/nf-ds3-capstone-churn-prevention/blob/main/ml-modelle/LogReg_Tuning.ipynb)
 
 **Strengths:**
 * Simple
 * Outputs well-calibrated probabilities
 * Used as a benchmark model to measure performance
 
-** Weaknesses: **
+**Weaknesses:**
 * Over-fit on the training set
 * Does not work well on high dimensions
 * Non linear problems can't be solved
 
 ## KNN: K-Nearest Neighbors
-Was used and tuned on precision to improve the voting classifier.
+Was used and tuned on precision to improve the voting classifier. [Checkout the Notebook](https://github.com/jb-ds2020/nf-ds3-capstone-churn-prevention/blob/main/ml-modelle/KNN_Tuning.ipynb)
 
 **Strengths:**
 * No training period
@@ -41,7 +41,7 @@ Was used and tuned on precision to improve the voting classifier.
 * Sensitiv to noisy data
 
 ## Support Vector Machines (SVM)
-We tried to tune a SVM on precision, but as we expected it was a big problem to classify this amount of data. 
+We tried to tune a SVM on precision, but as we expected it was a big problem to classify this amount of data. [Checkout the Notebook](https://github.com/jb-ds2020/nf-ds3-capstone-churn-prevention/blob/main/ml-modelle/SVM_Tuning.ipynb)
 
 **Strengths:**
 * Effective in high dimensional spaces, or when there are a lot of features.
@@ -52,7 +52,7 @@ We tried to tune a SVM on precision, but as we expected it was a big problem to 
 * Doesn't directly provide probability estimates.
 
 ## Ensamble method: Random Forest
-Random Forest was the best classifier we used. We tuned one on recall and one on precision and used both in the stacking and voting classifier.
+Random Forest was the best classifier we used. We tuned one on recall and one on precision and used both in the stacking and voting classifier. [Checkout the Notebook](https://github.com/jb-ds2020/nf-ds3-capstone-churn-prevention/blob/main/ml-modelle/RandomForest_Tuning.ipynb)
 
 **Strengths:**
 * Runtimes are quite fast, and they are able to deal with unbalanced and missing data.
@@ -63,7 +63,7 @@ Random Forest was the best classifier we used. We tuned one on recall and one on
 * They may over-fit data sets that are particularly noisy
 
 ## Ensamble method: XGBoost
-Was used in stacking and voting classifier. So it is similar to Random Forest the scores were great as well. We trained it on recall.
+Was used in stacking and voting classifier. So it is similar to Random Forest the scores were great as well. We trained it on recall. [Checkout the Notebook](https://github.com/jb-ds2020/nf-ds3-capstone-churn-prevention/blob/main/ml-modelle/XGBoost_Tuning.ipynb)
 
 **Strength:**
 * Regularization: XGBoost has in-built L1 (Lasso Regression) and L2 (Ridge Regression) regularization which prevents the model from overfitting. That is why, XGBoost is also called regularized form of GBM (Gradient Boosting Machine).
