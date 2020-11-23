@@ -44,5 +44,5 @@ Done:
 
 In Progress:
 - Final presentation
-- Commenting
+- Documentation
 # Final presentation 27th November 2020
