@@ -34,7 +34,7 @@ Was used and tuned on precision to improve the voting classifier.
 * Data can be added seamlessly
 * Simple to understand and interpret
 
-** Weaknesses: **
+**Weaknesses:**
 * Does not work well on large datasets
 * Need feature scaling
 * Does not work well on high dimensions
@@ -47,7 +47,7 @@ We tried to tune a SVM on precision, but as we expected it was a big problem to 
 * Effective in high dimensional spaces, or when there are a lot of features.
 * Kernel functions can be used to adapt to different cases, and can be completely customized if needed. Thus SVMs are versatile.
 
-** Weaknesses: **
+**Weaknesses:**
 * Doesn't perform well with large datasets.
 * Doesn't directly provide probability estimates.
 
@@ -59,7 +59,7 @@ Random Forest was the best classifier we used. We tuned one on recall and one on
 * Doesn't require much data pre-processing, and can handle data which hasn't been normalized, or encoded for Machine Learning Suitability.
 * Combines many "weak learners" to one "strong learner"
 
-** Weaknesses: **
+**Weaknesses:**
 * They may over-fit data sets that are particularly noisy
 
 ## Ensamble method: XGBoost
@@ -72,5 +72,5 @@ Was used in stacking and voting classifier. So it is similar to Random Forest th
 * Cross Validation: XGBoost allows user to run a cross-validation at each iteration of the boosting process and thus it is easy to get the exact optimum number of boosting iterations in a single run. This is unlike GBM where we have to run a grid-search and only a limited values can be tested.
 * Effective Tree Pruning: A GBM would stop splitting a node when it encounters a negative loss in the split. Thus it is more of a greedy algorithm. XGBoost on the other hand make splits upto the max_depth specified and then start pruning the tree backwards and remove splits beyond which there is no positive gain.
 
-** Weaknesses: **
+**Weaknesses:**
 * Hard to tune.
