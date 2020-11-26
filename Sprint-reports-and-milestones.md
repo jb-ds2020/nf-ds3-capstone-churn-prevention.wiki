@@ -46,4 +46,4 @@ In Progress:
 - Final presentation
 - Documentation
 
-# [Final presentation 27th November 2020](https://github.com/jb-ds2020/nf-ds3-capstone-churn-prevention/blob/main/Capstone_Zeit_Presentation.pdf)
+# [Final presentation](https://github.com/jb-ds2020/nf-ds3-capstone-churn-prevention/blob/main/Capstone_Zeit_Presentation.pdf)
